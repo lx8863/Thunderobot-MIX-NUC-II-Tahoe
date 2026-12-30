@@ -1,0 +1,58 @@
+{
+  "model": "MacPro7,1",
+  "boot_args": "-v keepsyms=1 debug=0x100 revpatch=cpuname,sbvmm phxdebug=1",
+  "csr_hex": "00000000",
+  "booter": {
+    "AllowRelocationBlock": false,
+    "AvoidRuntimeDefrag": true,
+    "ClearTaskSwitchBit": false,
+    "DevirtualiseMmio": true,
+    "DisableSingleUser": false,
+    "DisableVariableWrite": false,
+    "DiscardHibernateMap": false,
+    "EnableSafeModeSlide": true,
+    "EnableWriteUnprotector": false,
+    "FixupAppleEfiImages": true,
+    "ForceBooterSignature": false,
+    "ForceExitBootServices": false,
+    "ProtectMemoryRegions": false,
+    "ProtectSecureBoot": false,
+    "ProtectUefiServices": false,
+    "ProvideCustomSlide": true,
+    "ProvideMaxSlide": 100,
+    "RebuildAppleMemoryMap": true,
+    "ResizeAppleGpuBars": -1,
+    "SetupVirtualMap": true,
+    "SignalAppleOS": false,
+    "SyncRuntimePermissions": true
+  },
+  "acpi": [
+    "SSDT-EC.aml",
+    "SSDT-PLUG-ALT.aml",
+    "SSDT-USBX.aml",
+    "SSDT-ALIBFix.aml"
+  ],
+  "kernel_patch_count": 25,
+  "kexts": [
+    "AppleMCEReporterDisabler.kext",
+    "Lilu.kext",
+    "NVMeFix.kext",
+    "RestrictEvents.kext",
+    "VirtualSMC.kext",
+    "AMDRyzenCPUPowerManagement.kext",
+    "PhxBringup.kext",
+    "USBToolBox.kext",
+    "UTBDefault.kext",
+    "RTL812xLucy.kext"
+  ],
+  "block": [
+    "com.apple.driver.AppleEthernetRL"
+  ],
+  "picker": {
+    "ShowPicker": true,
+    "Timeout": 0,
+    "HideAuxiliary": false
+  },
+  "scan": 0,
+  "debug": 67
+}

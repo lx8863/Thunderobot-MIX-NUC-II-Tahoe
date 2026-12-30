@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/docs/*.md
+!/tools/
+!/tools/check.command
+!/profiles/
+!/profiles/*.json

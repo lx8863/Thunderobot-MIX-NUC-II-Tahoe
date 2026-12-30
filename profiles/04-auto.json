@@ -1,0 +1,64 @@
+{
+  "model": "MacPro7,1",
+  "boot_args": "keepsyms=1 debug=0x100 revpatch=cpuname,sbvmm phxdebug=1 wujiexhci=1 phxkick=5000 ipc_control_port_options=0 -amfipassbeta amfi=0x80 amfi_get_out_of_my_way=0x1 -shdavd",
+  "csr_hex": "7f080000",
+  "booter": {
+    "AllowRelocationBlock": false,
+    "AvoidRuntimeDefrag": true,
+    "ClearTaskSwitchBit": false,
+    "DevirtualiseMmio": true,
+    "DisableSingleUser": false,
+    "DisableVariableWrite": false,
+    "DiscardHibernateMap": false,
+    "EnableSafeModeSlide": true,
+    "EnableWriteUnprotector": false,
+    "FixupAppleEfiImages": true,
+    "ForceBooterSignature": false,
+    "ForceExitBootServices": false,
+    "ProtectMemoryRegions": false,
+    "ProtectSecureBoot": false,
+    "ProtectUefiServices": false,
+    "ProvideCustomSlide": true,
+    "ProvideMaxSlide": 100,
+    "RebuildAppleMemoryMap": true,
+    "ResizeAppleGpuBars": -1,
+    "SetupVirtualMap": true,
+    "SignalAppleOS": false,
+    "SyncRuntimePermissions": true
+  },
+  "acpi": [
+    "SSDT-EC.aml",
+    "SSDT-PLUG-ALT.aml",
+    "SSDT-USBX.aml",
+    "SSDT-ALIBFix.aml"
+  ],
+  "kernel_patch_count": 25,
+  "kexts": [
+    "AppleMCEReporterDisabler.kext",
+    "Lilu.kext",
+    "RealtekBluetoothFirmware.kext",
+    "BlueToolFixup.kext",
+    "AMFIPass.kext",
+    "NVMeFix.kext",
+    "RestrictEvents.kext",
+    "VirtualSMC.kext",
+    "AMDRyzenCPUPowerManagement.kext",
+    "SimpleHDA.kext",
+    "PhxBringup.kext",
+    "PhxXhciKick.kext",
+    "WujieXhciIntx.kext",
+    "USBToolBox.kext",
+    "UTBDefault.kext",
+    "RTL812xLucy.kext"
+  ],
+  "block": [
+    "com.apple.driver.AppleEthernetRL"
+  ],
+  "picker": {
+    "ShowPicker": false,
+    "Timeout": 3,
+    "HideAuxiliary": true
+  },
+  "scan": 257,
+  "debug": 0
+}
