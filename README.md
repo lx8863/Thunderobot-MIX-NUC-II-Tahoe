@@ -2,7 +2,7 @@
 
 Ryzen 7 8745HS · Radeon 780M · OpenCore 1.0.8 · Tahoe 26.7.3（25G342）
 
-记录两台雷神迷你主机从 Ventura 启动停滞到 Tahoe 桌面的移植过程。适合已经有可启动 EFI、想对照驱动和排查问题的人。这里提供配置摘要与只读诊断工具，不含可直接启动的 EFI、苹果安装介质或驱动二进制。
+记录两台雷神迷你主机从 Ventura 启动停滞到 Tahoe 桌面的移植过程。适合已经有可启动 EFI、想对照驱动和排查问题的人。[下载完整 EFI 和 780M 驱动](https://github.com/lx8863/Thunderobot-MIX-NUC-II-Tahoe/releases/tag/v0.1.0) · [填写三码与安装说明](docs/release.md)。请先生成自己的设备身份。
 
 ## 实机进度
 
